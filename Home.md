@@ -15,5 +15,5 @@
   - 単語修正
     - [ ] matcher = マッチャー : `macro_rules!` の パターン の左辺のとき
     - [ ] transcriber = トランスクライバー : `macro_rules!` の パターン の右辺のとき
-- [ ] Issue
+- [ ] そのほか
   - [ ] `{{ #include }}` された HTML の中身が message.pot に抽出されない。
