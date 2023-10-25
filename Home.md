@@ -12,6 +12,8 @@
   - https://github.com/rust-lang/mdBook/issues/2052 でどうにかならんか？試す
 - [ ] 言語ピッカー追加したい
 - [ ] 和訳
-
+  - 単語修正
+    - [ ] matcher = マッチャー : `macro_rules!` の パターン の左辺のとき
+    - [ ] transcriber = トランスクライバー : `macro_rules!` の パターン の右辺のとき
 - [ ] Issue
   - [ ] `{{ #include }}` された HTML の中身が message.pot に抽出されない。
